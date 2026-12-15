@@ -6,5 +6,6 @@ Database parameters and sender email account can be set in app.properties file.
 
 When news are found, app will filter them through black list and notify subscribers. Errors will be sent to an account set in global exception handler (ExceptionNotifier.java).
 
-Example of an email subscribers would receive:
+Whole news page content would be sent in an email and subscriber could access the attachments. See the example bellow.
+
 ![Email screenshot example](docs/web_scrape_example.png)
